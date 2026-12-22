@@ -2,18 +2,18 @@
 
 基于 SmartTube 的 Android 手机端适配版，仅发布产品说明、版本更新信息与编译好的安装包（APK），不在此仓库托管源码。
 
-## 安装包信息（当前版本：`v33.0`）
+## 安装包信息（当前版本：`v33.0.1`）
 
 | 项目 | 信息 |
 | --- | --- |
 | 应用名称 | SmartTube |
 | 包名 | `app.smarttube.mobile` |
-| 版本号 | `33.0`（`versionCode: 2489`） |
+| 版本号 | `33.0.1`（`versionCode: 2490`） |
 | 架构 | `arm64-v8a` |
 | 系统要求 | Android 5.0+（`minSdk 21` / `targetSdk 34`） |
-| 安装包 | [`SmartTube_mobile_33.0_arm64-v8a.apk`](https://github.com/287677458-netizen/smarttube-mobile/releases/latest) |
+| 安装包 | [`SmartTube_mobile_33.0.1_arm64-v8a.apk`](https://github.com/287677458-netizen/smarttube-mobile/releases/latest) |
 | 文件大小 | 31.98 MB |
-| SHA-256 | `1D1BBFD799CB1D1F9CC440B431F80A8E9B5E1EEE9FF23AFAA78ED38D1A6D4647` |
+| SHA-256 | `6F947621ACD00CD8869A4FB2931A1349A5DCE64214C487014AECAF61BF39A3C0` |
 
 > 说明：本版本为个人构建的测试安装包（Debug 签名）。
 
@@ -42,6 +42,9 @@
 2. 安装完成后，应用会定期检查本仓库的 Releases 更新；如提示需要权限，请允许“安装未知应用”。
 
 ## 版本记录
+
+### v33.0.1（`versionCode: 2490`）
+- 修复「设置 → 关于 → 自动检查更新间隔」点击后弹窗被设置页面遮挡的问题，改为原生单选分类（关闭 / 每次启动 / 每小时 / 每天（默认）/ 每周），选中即刻保存生效。
 
 ### v33.0（`versionCode: 2489`）
 - 「设置 → 关于」新增**自动检查更新间隔**设置按钮，默认**每天**（可选：关闭 / 每次启动 / 每小时 / 每天 / 每周）。
