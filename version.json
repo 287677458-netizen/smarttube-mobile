@@ -1,0 +1,43 @@
+{
+    "tag_name":  "v33.0.2",
+    "name":  "SmartTube Mobile v33.0.2",
+    "versionCode":  2491,
+    "sha256":  "326A5C32977F3FD0DAA5FA30D83BB5130CADFEA93B30BF57E093C995804033A7",
+    "html_url":  "https://github.com/287677458-netizen/smarttube-mobile/releases/tag/v33.0.2",
+    "apkName":  "SmartTube_mobile_33.0.2_arm64-v8a.apk",
+    "apkSize":  33537091,
+    "downloadUrl":  "https://github.com/287677458-netizen/smarttube-mobile/releases/download/v33.0.2/SmartTube_mobile_33.0.2_arm64-v8a.apk",
+    "notes":  "versionCode: 2491\n\nSmartTube Mobile v33.0.2（arm64-v8a）\n\n安装包校验信息：\n- 包名：app.smarttube.mobile\n- 大小：31.98 MB\n- SHA-256：326A5C32977F3FD0DAA5FA30D83BB5130CADFEA93B30BF57E093C995804033A7\n- 签名类型：Debug 测试签名\n\n本次更新内容：\n1. 检查更新速度大幅优化：改为并发竞速 3 个免限流地址（HEAD /releases/latest 单跳探测 + raw version.json + Release smarttube_mobile.json 清单），超时收紧至 4.5s/5s，已是最新版时秒返。\n2. 默认自动检查更新间隔改为“每次启动”（每次冷启动自动检查一次，避免弹窗刷屏，可在「设置 → 关于 → 自动检查更新间隔」修改）。",
+    "package":  {
+                    "downloadUrl":  "https://github.com/287677458-netizen/smarttube-mobile/releases/download/v33.0.2/SmartTube_mobile_33.0.2_arm64-v8a.apk",
+                    "downloadUrlList_arm64-v8a":  [
+                                                      "https://github.com/287677458-netizen/smarttube-mobile/releases/download/v33.0.2/SmartTube_mobile_33.0.2_arm64-v8a.apk"
+                                                  ]
+                },
+    "33.0.2":  {
+                   "versionCode":  2491,
+                   "sha256":  "326A5C32977F3FD0DAA5FA30D83BB5130CADFEA93B30BF57E093C995804033A7",
+                   "changelog":  [
+                                     "SmartTube Mobile v33.0.2（arm64-v8a）",
+                                     "安装包校验信息：",
+                                     "- 包名：app.smarttube.mobile",
+                                     "- 大小：31.98 MB",
+                                     "- SHA-256：326A5C32977F3FD0DAA5FA30D83BB5130CADFEA93B30BF57E093C995804033A7",
+                                     "- 签名类型：Debug 测试签名",
+                                     "本次更新内容：",
+                                     "1. 检查更新速度大幅优化：改为并发竞速 3 个免限流地址（HEAD /releases/latest 单跳探测 + raw version.json + Release smarttube_mobile.json 清单），超时收紧至 4.5s/5s，已是最新版时秒返。",
+                                     "2. 默认自动检查更新间隔改为“每次启动”（每次冷启动自动检查一次，避免弹窗刷屏，可在「设置 → 关于 → 自动检查更新间隔」修改）。"
+                                 ],
+                   "changelog_zh":  [
+                                        "SmartTube Mobile v33.0.2（arm64-v8a）",
+                                        "安装包校验信息：",
+                                        "- 包名：app.smarttube.mobile",
+                                        "- 大小：31.98 MB",
+                                        "- SHA-256：326A5C32977F3FD0DAA5FA30D83BB5130CADFEA93B30BF57E093C995804033A7",
+                                        "- 签名类型：Debug 测试签名",
+                                        "本次更新内容：",
+                                        "1. 检查更新速度大幅优化：改为并发竞速 3 个免限流地址（HEAD /releases/latest 单跳探测 + raw version.json + Release smarttube_mobile.json 清单），超时收紧至 4.5s/5s，已是最新版时秒返。",
+                                        "2. 默认自动检查更新间隔改为“每次启动”（每次冷启动自动检查一次，避免弹窗刷屏，可在「设置 → 关于 → 自动检查更新间隔」修改）。"
+                                    ]
+               }
+}
