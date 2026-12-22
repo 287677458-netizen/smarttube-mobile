@@ -13,7 +13,7 @@
 | 系统要求 | Android 5.0+（`minSdk 21` / `targetSdk 34`） |
 | 安装包 | [`SmartTube_mobile_32.98_arm64-v8a.apk`](https://github.com/287677458-netizen/smarttube-mobile/releases/latest) |
 | 文件大小 | 31.98 MB |
-| SHA-256 | `EFF11C517BE4465C0D2C1F1A340C90C4E03F04076D6AAC6773F2348EE56F90CD` |
+| SHA-256 | `BA2F467FAB4FCE2EB91F3965FF328A3690A6DEDAC7F8FA909492603242B46532` |
 
 > 说明：本版本为个人构建的测试安装包（Debug 签名）。
 
@@ -48,4 +48,4 @@
 - 优化播放器标题与按钮区尺寸，修复时间显示重叠、搜索按钮闪退、控制按钮短点误触发长按问题。
 - 播放器顶部新增独立`倍速`按钮，横屏控制栏合并为单排。
 - 评论区新增右上角关闭按钮，并增加 Web WatchNext 兜底重试。
-- 集成 GitHub Releases 实时检查更新与下载安装能力。
+- 集成 GitHub Releases 实时检查更新与下载安装能力（优先直连无 API 限流的 Release 清单文件，避免共享/VPN IP 触发 HTTP 403 限流）。
