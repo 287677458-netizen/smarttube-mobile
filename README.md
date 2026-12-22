@@ -2,18 +2,18 @@
 
 基于 SmartTube 的 Android 手机端适配版，仅发布产品说明、版本更新信息与编译好的安装包（APK），不在此仓库托管源码。
 
-## 安装包信息（当前版本：`v33.0.1`）
+## 安装包信息（当前版本：`v33.0.2`）
 
 | 项目 | 信息 |
 | --- | --- |
 | 应用名称 | SmartTube |
 | 包名 | `app.smarttube.mobile` |
-| 版本号 | `33.0.1`（`versionCode: 2490`） |
+| 版本号 | `33.0.2`（`versionCode: 2491`） |
 | 架构 | `arm64-v8a` |
 | 系统要求 | Android 5.0+（`minSdk 21` / `targetSdk 34`） |
-| 安装包 | [`SmartTube_mobile_33.0.1_arm64-v8a.apk`](https://github.com/287677458-netizen/smarttube-mobile/releases/latest) |
+| 安装包 | [`SmartTube_mobile_33.0.2_arm64-v8a.apk`](https://github.com/287677458-netizen/smarttube-mobile/releases/latest) |
 | 文件大小 | 31.98 MB |
-| SHA-256 | `6F947621ACD00CD8869A4FB2931A1349A5DCE64214C487014AECAF61BF39A3C0` |
+| SHA-256 | `326A5C32977F3FD0DAA5FA30D83BB5130CADFEA93B30BF57E093C995804033A7` |
 
 > 说明：本版本为个人构建的测试安装包（Debug 签名）。
 
@@ -42,6 +42,10 @@
 2. 安装完成后，应用会定期检查本仓库的 Releases 更新；如提示需要权限，请允许“安装未知应用”。
 
 ## 版本记录
+
+### v33.0.2（`versionCode: 2491`）
+- 大幅加快检查更新速度：并发竞速 `HEAD /releases/latest`、`raw.githubusercontent.com/main/version.json` 与 `smarttube_mobile.json`，收紧连接/读取超时至 `4.5s/5s`，最新版时单跳秒返。
+- 自动检查更新默认间隔改为**每次启动**（仍可在「设置 → 关于 → 自动检查更新间隔」自由切换）。
 
 ### v33.0.1（`versionCode: 2490`）
 - 修复「设置 → 关于 → 自动检查更新间隔」点击后弹窗被设置页面遮挡的问题，改为原生单选分类（关闭 / 每次启动 / 每小时 / 每天（默认）/ 每周），选中即刻保存生效。
