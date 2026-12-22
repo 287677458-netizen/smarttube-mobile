@@ -1,2 +1,51 @@
-# smarttube-mobile
-SmartTube Mobile (Android phone adaptation) - product info, changelog and APK releases only
+# SmartTube Mobile
+
+基于 SmartTube 的 Android 手机端适配版，仅发布产品说明、版本更新信息与编译好的安装包（APK），不在此仓库托管源码。
+
+## 安装包信息（当前版本：`v32.98`）
+
+| 项目 | 信息 |
+| --- | --- |
+| 应用名称 | SmartTube |
+| 包名 | `app.smarttube.mobile` |
+| 版本号 | `32.98`（`versionCode: 2488`） |
+| 架构 | `arm64-v8a` |
+| 系统要求 | Android 5.0+（`minSdk 21` / `targetSdk 34`） |
+| 安装包 | [`SmartTube_mobile_32.98_arm64-v8a.apk`](https://github.com/287677458-netizen/smarttube-mobile/releases/latest) |
+| 文件大小 | 31.98 MB |
+| SHA-256 | `EFF11C517BE4465C0D2C1F1A340C90C4E03F04076D6AAC6773F2348EE56F90CD` |
+
+> 说明：本版本为个人构建的测试安装包（Debug 签名）。
+
+## 主要特性
+
+- **手机端界面适配**：双列视频卡片流、全屏手势兼容（底部上滑可返回桌面）、搜索页竖向双列展示、频道与设置宽度约束。
+- **首页标签与无限下拉**：
+  - 移除首页“全部”聚合页，“推荐视频”默认排在第一位。
+  - 支持所有首页分栏上拉/下拉持续加载更多内容，并优化横向滑动防误触。
+  - 支持通过标签栏右侧 `≡` 按钮或长按标签自定义顺序并本地保存。
+  - 将“人工智能和更多主题”整合为“人工智能”分栏，并针对性拉取 AI 相关视频。
+- **播放体验优化**：
+  - 默认竖屏打开播放器，支持手动一键切换横竖屏。
+  - 顶部栏精简为紧凑操作按钮：`返回`、`倍速`（独立弹出速度选择并实时显示当前倍速）、`评论`、`旋转屏幕`。
+  - 竖屏采用紧凑双排控制栏并隐藏与剩余时间重叠的时钟；横屏合并为单排控制栏以减少遮挡。
+  - 优化控制栏短点响应，修复部分控制按钮短点误触发长按菜单的问题。
+- **评论区支持**：
+  - 兼容 Web 端评论接口与多级回退重试，提升加载成功率。
+  - 评论/聊天面板右上角增加关闭按钮，便于单手关闭。
+- **应用内实时更新**：
+  - 启动及手动检查时自动查询 GitHub Releases 最新版本，支持查看更新日志、下载进度与一键拉起安装。
+
+## 下载与更新
+
+1. 前往 [Releases](https://github.com/287677458-netizen/smarttube-mobile/releases/latest) 下载 `SmartTube_mobile_<version>_arm64-v8a.apk` 安装。
+2. 安装完成后，应用会定期检查本仓库的 Releases 更新；如提示需要权限，请允许“安装未知应用”。
+
+## 版本记录
+
+### v32.98（`versionCode: 2488`）
+- 正式发布 SmartTube Mobile 手机适配版安装包与产品说明。
+- 优化播放器标题与按钮区尺寸，修复时间显示重叠、搜索按钮闪退、控制按钮短点误触发长按问题。
+- 播放器顶部新增独立`倍速`按钮，横屏控制栏合并为单排。
+- 评论区新增右上角关闭按钮，并增加 Web WatchNext 兜底重试。
+- 集成 GitHub Releases 实时检查更新与下载安装能力。
